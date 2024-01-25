@@ -5,7 +5,7 @@ If scenes don't seem to play right or the controls don't respond like you expect
 1. Ensure you are using the ExoPlayer added in [#62](https://github.com/damontecres/StashAppAndroidTV/pull/62)
     1. Settings->Which player to use for playback
 2. Try different Stream options in settings
-    a. HLS & DASH usually work best
+    1. HLS & DASH usually work best
 3. Try forcing a transcode with the `Play with Transcoding` button
 
 Still having issues? [File an issue](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) with details including the file's video codec, audio codec, resolution, etc.
