@@ -7,6 +7,7 @@ If scenes don't seem to play right or the controls don't respond like you expect
 2. Try different Stream options in settings
     1. HLS & DASH usually work best
 3. Try forcing a transcode with the `Play with Transcoding` button
+    1. Find this on the scene details view by navigating down a few times to the `Actions` list
 
 Still having issues? [File an issue](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) with details including the file's video codec, audio codec, resolution, etc.
 
