@@ -12,3 +12,9 @@ The app supports many devices running Android TV OS, such as the NVIDIA Shield, 
 | Fire TV Stick Lite | AFTSS | Fire OS 7 | `v0.2.2` | Pretty slow |
 | Emulator | N/A | Android 6.0 | `v0.2.4` | Minimal testing |
 | Emulator | N/A | Android 14.0 | All | |
+
+### References
+
+- https://apilevels.com/
+- https://developer.amazon.com/docs/fire-tv/identify-amazon-fire-tv-devices.html
+- https://developer.amazon.com/docs/fire-tv/fire-os-overview.html
