@@ -23,3 +23,11 @@ See also [#59](https://github.com/damontecres/StashAppAndroidTV/issues/59).
 # I can't submit the server URL when using a remote phone app
 
 See [this issue](https://github.com/damontecres/StashAppAndroidTV/issues/63#issuecomment-1908428845) for some possible workarounds.
+
+# Connection problems with a large server
+
+If you have a Stash server with a _lot_ of items (more than ~50,000-100,000 items, but can vary!), queries may take longer than the default 15 second timeout.
+
+You can try adjusting the advanced setting `Network timeout in seconds` ([#253](https://github.com/damontecres/StashAppAndroidTV/pull/253)), to increase or remove the network timeout.
+
+Additionally, consider disabling `Show position footer on grids` ([#200](https://github.com/damontecres/StashAppAndroidTV/pull/200)) in advanced settings as well. When this is enabled, lots of items have to be scanned which can be slow if there are a lot. It also increases memory usage.
