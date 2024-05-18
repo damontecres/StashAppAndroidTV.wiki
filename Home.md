@@ -1,3 +1,7 @@
 Welcome to the StashAppAndroidTV wiki!
 
-See [Tips & Tricks](https://github.com/damontecres/StashAppAndroidTV/wiki/Tips-&-Tricks)
+## [Tips & Tricks](https://github.com/damontecres/StashAppAndroidTV/wiki/Tips-&-Tricks)
+
+## [Device Compatibility](https://github.com/damontecres/StashAppAndroidTV/wiki/Device-Compatibility)
+
+## [Updating](https://github.com/damontecres/StashAppAndroidTV/wiki/Updating)
