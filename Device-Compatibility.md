@@ -7,8 +7,8 @@ The app supports many devices running Android TV OS, such as the NVIDIA Shield, 
 | Device | Model | OS Version | App version(s) | Notes |
 | -- | -- | -- | -- | -- |
 | Shield TV | P3430 | Shield Exp 9.1.1 | All | 2019 Tube non-Pro |
-| Shield TV | P2897 | Shield Exp 9.1.1 | All | 2017 non-Pro |
-| Fire TV Stick 4K Max | AFTKRT | Fire OS 8 | `v0.2.2` | 2023, 2nd gen |
+| Shield TV | P2897 | Shield Exp 9.1.1 | `v0.2.7` | 2017 non-Pro |
+| Fire TV Stick 4K Max | AFTKRT | Fire OS 8 | `v0.2.7` | 2023, 2nd gen |
 | Fire TV Stick Lite | AFTSS | Fire OS 7 | `v0.2.2` | Pretty slow |
 | Emulator | N/A | Android 6.0 | `v0.2.4` | Minimal testing |
 | Emulator | N/A | Android 14.0 | All | |
