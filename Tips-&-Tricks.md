@@ -31,3 +31,19 @@ If you have a Stash server with a _lot_ of items (more than ~50,000-100,000 item
 You can try adjusting the advanced setting `Network timeout in seconds` ([#253](https://github.com/damontecres/StashAppAndroidTV/pull/253)), to increase or remove the network timeout.
 
 Additionally, consider disabling `Show position footer on grids` ([#200](https://github.com/damontecres/StashAppAndroidTV/pull/200)) in advanced settings as well. When this is enabled, lots of items have to be scanned which can be slow if there are a lot. It also increases memory usage.
+
+# Direct play vs transcode
+
+If encountering issues, users can override the decision by selecting the option at the bottom of a scene's details page.
+
+## `v0.2.7` or newer
+
+Starting with `v0.2.7`, the app will check the device's codec support against the scene's primary file metadata comparing the video codec (eg HEVC, H264), audio codec (eg AC3, MP3), and container format (eg AVI, MP4). If the app believes the device supports all three, the file will be played directly without transcoding.
+
+It's not always possible to determine every supported codec or format, so some formats are assumed to be supported, such as AC3 audio or MP4 containers. These assumptions can be adjusted in advanced settings.
+
+See also [#273](https://github.com/damontecres/StashAppAndroidTV/pull/273) and [#274](https://github.com/damontecres/StashAppAndroidTV/pull/274)
+
+## `v0.2.6` or earlier
+
+In `v0.2.6` and earlier, the app relies on the server telling it whether or not a scene can be direct played.
