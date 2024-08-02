@@ -1,4 +1,4 @@
-# General playback issues
+## General playback issues
 
 If scenes don't seem to play right or the controls don't respond like you expect, try following these steps:
 
@@ -12,7 +12,7 @@ If scenes don't seem to play right or the controls don't respond like you expect
 
 Still having issues? [File an issue](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) with details including the file's video codec, audio codec, resolution, etc.
 
-# Scene audio plays, but not video (or vice versa)
+## Scene audio plays, but not video (or vice versa)
 
 This probably means that the server is providing a direct play stream, but the device lacks support to decode either the video or audio stream.
 
@@ -20,11 +20,19 @@ You can try forcing a transcode with the `Play with Transcoding` button.
 
 See also [#59](https://github.com/damontecres/StashAppAndroidTV/issues/59).
 
-# I can't submit the server URL when using a remote phone app
+## The app crashed!
+
+Oh no! It can be difficult to account for every possible variant of data that you can add to your server, so crashes do happen! Please [file a bug report](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) so the developers can investigate.
+
+Starting with `v0.3.3`, when the app crashes, a dialog will give the option to send the crash report to your server. This only works if the [StashAppAndroidTV companion](https://github.com/damontecres/StashAppAndroidTV-Companion) plugin is installed on the server.
+
+See [Gathering App Logs](https://github.com/damontecres/StashAppAndroidTV/wiki/Gathering-app-logs) for more information.
+
+## I can't submit the server URL when using a remote phone app
 
 See [this issue](https://github.com/damontecres/StashAppAndroidTV/issues/63#issuecomment-1908428845) for some possible workarounds.
 
-# Connection problems with a large server
+## Connection problems with a large server
 
 If you have a Stash server with a _lot_ of items (more than ~50,000-100,000 items, but can vary!), queries may take longer than the default 15 second timeout.
 
@@ -32,11 +40,11 @@ You can try adjusting the advanced setting `Network timeout in seconds` ([#253](
 
 Additionally, consider disabling `Show position footer on grids` ([#200](https://github.com/damontecres/StashAppAndroidTV/pull/200)) in advanced settings as well. When this is enabled, lots of items have to be scanned which can be slow if there are a lot. It also increases memory usage.
 
-# Direct play vs transcode
+## Direct play vs transcode
 
 If encountering issues, users can override the decision by selecting the option at the bottom of a scene's details page.
 
-## `v0.2.7` or newer
+### `v0.2.7` or newer
 
 Starting with `v0.2.7`, the app will check the device's codec support against the scene's primary file metadata comparing the video codec (eg HEVC, H264), audio codec (eg AC3, MP3), and container format (eg AVI, MP4). If the app believes the device supports all three, the file will be played directly without transcoding.
 
@@ -44,6 +52,6 @@ It's not always possible to determine every supported codec or format, so some f
 
 See also [#273](https://github.com/damontecres/StashAppAndroidTV/pull/273) and [#274](https://github.com/damontecres/StashAppAndroidTV/pull/274)
 
-## `v0.2.6` or earlier
+### `v0.2.6` or earlier
 
 In `v0.2.6` and earlier, the app relies on the server telling it whether or not a scene can be direct played.
