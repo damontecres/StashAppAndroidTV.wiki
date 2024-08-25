@@ -9,6 +9,7 @@ If scenes don't seem to play right or the controls don't respond like you expect
     1. HLS & DASH usually work best
 3. Try forcing a transcode with the `Play with Transcoding` button
     1. Find this on the scene details view by navigating down a few times to the `Actions` list
+4. Try disabling experimental features in Advanced Settings
 
 Still having issues? [File an issue](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) with details including the file's video codec, audio codec, resolution, etc.
 
@@ -37,8 +38,6 @@ See [this issue](https://github.com/damontecres/StashAppAndroidTV/issues/63#issu
 If you have a Stash server with a _lot_ of items (more than ~50,000-100,000 items, but can vary!), queries may take longer than the default 15 second timeout.
 
 You can try adjusting the advanced setting `Network timeout in seconds` ([#253](https://github.com/damontecres/StashAppAndroidTV/pull/253)), to increase or remove the network timeout.
-
-Additionally, consider disabling `Show position footer on grids` ([#200](https://github.com/damontecres/StashAppAndroidTV/pull/200)) in advanced settings as well. When this is enabled, lots of items have to be scanned which can be slow if there are a lot. It also increases memory usage.
 
 ## Direct play vs transcode
 
