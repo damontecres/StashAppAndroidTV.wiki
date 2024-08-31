@@ -12,7 +12,7 @@ The app supports many devices running Android TV OS, such as the NVIDIA Shield, 
 | Fire TV Stick 4K Max    | AFTKRT        | Fire OS 8        | `v0.4.0`    | 2023, 2nd gen                          |
 | Fire TV Stick Lite      | AFTSS         | Fire OS 7        | `v0.4.0`    | Pretty slow                            |
 | Chromecast w/ Google TV | Chromecast HD | Android TV 12    | `v0.3.4`    | HD/non-4K                              |
-| Emulator                | x86           | Android TV 6     | `v0.4.0`    | Minimal testing, some icons don't show |
+| Emulator                | x86           | Android TV 6     | `v0.4.0`    | Minimal testing<br/>Some icons don't show |
 | Emulator                | arm64         | Android TV 14    | `v0.4.0`    |                                        |
 
 The app version represents the latest version of the app that was tested.
