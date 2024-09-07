@@ -15,17 +15,19 @@ Still having issues? [File an issue](https://github.com/damontecres/StashAppAndr
 
 ## Scene audio plays, but not video (or vice versa)
 
-This probably means that the server is providing a direct play stream, but the device lacks support to decode either the video or audio stream.
+This probably means that the device thinks (or a preference overrides) that it can direct play the video. There are some other advanced settings that can be checked as well.
 
-You can try forcing a transcode with the `Play with Transcoding` button.
-
-See also [#59](https://github.com/damontecres/StashAppAndroidTV/issues/59).
+You can try:
+1. Force a transcode with the `Play with Transcoding` button on the scene details page
+2. Change codec overrides configured in advanced settings
+3. Disable video filters in advanced settings
+4. Disable experimental features in advanced settings
 
 ## The app crashed!
 
-Oh no! It can be difficult to account for every possible variant of data that you can add to your server, so crashes do happen! Please [file a bug report](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) so the developers can investigate.
+Oh no! It can be difficult to account for all possible varieties of data that you can add to Stash, so crashes can happen! Please [file a bug report](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) so the developers can investigate.
 
-Starting with `v0.3.3`, when the app crashes, a dialog will give the option to send the crash report to your server. This only works if the [StashAppAndroidTV companion](https://github.com/damontecres/StashAppAndroidTV-Companion) plugin is installed on the server.
+Starting with `v0.3.3`, when the app crashes, a dialog will give the option to send the crash report to _your Stash server_. This only works if the [StashAppAndroidTV companion](https://github.com/damontecres/StashAppAndroidTV-Companion) plugin is installed on the server though.
 
 See [Gathering App Logs](https://github.com/damontecres/StashAppAndroidTV/wiki/Gathering-app-logs) for more information.
 
