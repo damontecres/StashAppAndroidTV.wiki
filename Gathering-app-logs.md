@@ -2,7 +2,9 @@ The easiest way to gather logs is to use the [StashAppAndroidTV Companion](https
 
 ## Quick steps
 
-1. Install the "StashAppAndroidTV Companion" plugin on your server in Settings->Plugins and search in the default Community source
+1. Install the plugin on your server by either:
+    1. In app settings, click "Install companion plugin" to trigger the install on your server
+    2. Or in server settings, go to Plugins and search for "StashAppAndroidTV Companion" in the default Community source
 2. Open the Android TV app
 3. Perform the steps that cause the issue
 4. If the app crashes, send the crash report to your server
