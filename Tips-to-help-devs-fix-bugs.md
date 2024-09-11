@@ -6,7 +6,7 @@ When selecting a saved filter, if an error like `Error with filter <id>! Probabl
 
 To help debug this:
 1. Write down the "id" which should be a number (eg 3 or 16)
-2. Go to your server's playground at `<stash-url>:<port>/playground`
+2. Go to your server's playground at `<stash-url>:<port>/playground` (eg `http://192.168.1.69:9999/playground`)
 3. Run this query, replacing `<id>` with the ID from step 1:
 ```
 query SavedFilter {
