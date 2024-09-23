@@ -1,6 +1,6 @@
 ## Overview
 
-The app supports many devices running Android TV OS, such as the NVIDIA Shield, Amazon Fire TV devices (Fire OS 6 or greater), or Chromecast with Google TV. It is not intended for use on phones or tablets. The minimum supported Android version is Android 6.0 (Marshmallow, API level 23).
+The app supports many devices running Android TV OS, such as the NVIDIA Shield, Amazon Fire TV devices (Fire OS 6 or greater), or Chromecast with Google TV. It is not designed for use on phones or tablets. The minimum supported Android version is Android 6.0 (Marshmallow, API level 23).
 
 ### Tested devices
 
@@ -8,12 +8,12 @@ The app supports many devices running Android TV OS, such as the NVIDIA Shield, 
 | ----------------------- | ------------- | ---------------- | ----------- | -------------------------------------- |
 | Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.4.0`    | 2019 Pro                               |
 | Shield TV               | P3430         | Shield Exp 9.1.1 | `v0.3.4`    | 2019 Tube non-Pro                      |
-| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.4.0`    | 2017 non-Pro                           |
+| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.4.2`    | 2017 non-Pro                           |
 | Fire TV Stick 4K Max    | AFTKRT        | Fire OS 8        | `v0.4.0`    | 2023, 2nd gen                          |
 | Fire TV Stick Lite      | AFTSS         | Fire OS 7        | `v0.4.0`    | Pretty slow                            |
 | Chromecast w/ Google TV | Chromecast HD | Android TV 12    | `v0.3.4`    | HD/non-4K                              |
 | Emulator                | x86           | Android TV 6     | `v0.4.0`    | Minimal testing<br/>Some icons don't show |
-| Emulator                | arm64         | Android TV 14    | `v0.4.0`    |                                        |
+| Emulator                | arm64         | Android TV 14    | `v0.4.2`    |                                        |
 
 The app version represents the latest version of the app that was tested.
 
