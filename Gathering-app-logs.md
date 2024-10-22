@@ -112,6 +112,10 @@ You can open the debug view by clicking on the app version 3-4 times on the sett
 3. Some additional debug information about URLs
 4. Logcat logs from the app
 
+#### Cache logging
+
+Cache hits/misses can be logged by enabling the setting under Settings->Advanced->Cache->"Cache Logging". You should kill and restart the app for this setting to take effect.
+
 #### Use adb/logcat
 If you are comfortable with the command line, you can use [ADB](https://www.xda-developers.com/install-adb-windows-macos-linux/) and [`logcat`](https://developer.android.com/tools/logcat) to gather logs from the device directly. There are more options for searching and filtering this way.
 
