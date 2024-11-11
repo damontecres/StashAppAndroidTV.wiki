@@ -14,6 +14,6 @@ You have to set a PIN when enabling read only mode. This PIN can be different fr
 
 ### How does it work?
 
-When read only mode is enabled, the app will remove or disable all of the buttons that can cause changed.
+When read only mode is enabled, the app will remove or disable all of the buttons that can modify the server.
 
-Additionally, since all server side changes are done using GraphQL "mutations", the app will block any of these network calls.
+Additionally, since all server side changes are done using GraphQL "mutations", the app blocks all of these network calls.
