@@ -6,7 +6,7 @@ In read only mode, the app will not be able to make any server-side changes such
 
 ### Scene Play history
 
-If both the app and server have Play History tracking enabled, **this will still be saved to the server**. To prevent this, either disable "Save play history" in the app's advanced settings or disable it server-side in Settings->Interface->"Enable Scene Play history".
+If both the app and server have Play History tracking enabled, **this will still be saved to the server**. To prevent this, either disable "Save play history" in the app's advanced settings or disable it server-side for all clients in Settings->Interface->"Enable Scene Play history".
 
 ### PIN Code
 
