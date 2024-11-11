@@ -21,6 +21,12 @@ You can try:
 3. Disable video filters in advanced settings
 4. Disable experimental features in advanced settings
 
+## Read only mode
+
+Starting in `v0.5.3`, the app supports a read only mode!
+
+See [Read Only Mode](https://github.com/damontecres/StashAppAndroidTV/wiki/Read-Only-Mode) for details!
+
 ## The app crashed!
 
 Oh no! It can be difficult to account for all possible varieties of data that you can add to Stash, so crashes can happen! Please [file a bug report](https://github.com/damontecres/StashAppAndroidTV/issues/new/choose) so the developers can investigate.
