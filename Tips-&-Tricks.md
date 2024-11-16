@@ -65,6 +65,6 @@ In `v0.2.6` and earlier, the app relies on the server telling it whether or not 
 
 This build is the current work-in-progress. It has the latest features, but may be unstable or have bugs!
 
-You can install the latest development debug build from the [develop pre-release](https://github.com/damontecres/StashAppAndroidTV/releases/tag/develop) using the [same methods install methods](https://github.com/damontecres/StashAppAndroidTV?tab=readme-ov-file#installation). The short code is `505547` or URL: https://aftv.news/505547
+You can install the latest development debug build from the [develop pre-release](https://github.com/damontecres/StashAppAndroidTV/releases/tag/develop) using the [same install methods](https://github.com/damontecres/StashAppAndroidTV?tab=readme-ov-file#installation). The short code is `505547` or URL: https://aftv.news/505547
 
 You can also use the in-app updater for development builds by changing the URL in `Settings->Advanced->Update URL` to https://api.github.com/repos/damontecres/StashAppAndroidTV/releases/tags/develop (replace `latest` with `tags/develop`).
