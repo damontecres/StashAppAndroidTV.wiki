@@ -6,7 +6,7 @@ The minimum supported Android TV version is Android TV 6.0 (Marshmallow, API lev
 
 ### Tested devices
 
-**Just because a device is not listed here does not mean it won't work!**
+**Just because a device is not listed here does not mean it will not work!**
 
 If you use a device not listed, please let us know so it can be added!
 
