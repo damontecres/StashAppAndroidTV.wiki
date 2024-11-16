@@ -6,18 +6,22 @@ The minimum supported Android TV version is Android TV 6.0 (Marshmallow, API lev
 
 ### Tested devices
 
+**Just because a device is not listed here does not mean it won't work!**
+
+If you use a device not listed, please let us know so it can be added!
+
 | Device                  | Model         | OS Version       | App version | Notes                                  |
 | ----------------------- | ------------- | ---------------- | ----------- | -------------------------------------- |
-| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.3`    | 2019 Pro                               |
-| Shield TV               | P3430         | Shield Exp 9.1.1 | `v0.3.4`    | 2019 Tube non-Pro                      |
-| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.3`    | 2017 non-Pro                           |
+| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.4`    | 2019 Pro                               |
+| Shield TV               | P3430         | Shield Exp 9.1.1 | `v0.5.4`    | 2019 Tube non-Pro                      |
+| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.4`    | 2017 non-Pro                           |
 | Fire TV Stick 4K Max    | AFTKRT        | Fire OS 8        | `v0.4.4`    | 2023, 2nd gen                          |
 | Fire TV Stick Lite      | AFTSS         | Fire OS 7        | `v0.4.0`    | Pretty slow                            |
-| Chromecast w/ Google TV | Chromecast HD | Android TV 12    | `v0.3.4`    | HD/non-4K                              |
+| Chromecast w/ Google TV | Chromecast HD | Android TV 12    | `v0.5.4`    | HD/non-4K                              |
 | Emulator                | x86           | Android TV 6     | `v0.4.0`    | Minimal testing<br/>Some icons don't show |
-| Emulator                | arm64         | Android TV 14    | `v0.5.3`    |                                        |
+| Emulator                | arm64         | Android TV 14    | `v0.5.4`    |                                        |
 
-The app version represents the latest version of the app that was tested.
+The app version is the latest version of the app that was tested.
 
 ### References
 
