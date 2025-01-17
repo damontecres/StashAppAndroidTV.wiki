@@ -12,14 +12,14 @@ If you use a device not listed, please let us know so it can be added!
 
 | Device                  | Model         | OS Version       | App version | Notes                                  |
 | ----------------------- | ------------- | ---------------- | ----------- | -------------------------------------- |
-| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.6`    | 2019 Pro                               |
-| Shield TV               | P3430         | Shield Exp 9.1.1 | `v0.5.4`    | 2019 Tube non-Pro                      |
-| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.6`    | 2017 non-Pro                           |
+| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.8`    | 2019 Pro                               |
+| Shield TV               | P3430         | Shield Exp 9.1.1 | `v0.5.8`    | 2019 Tube non-Pro                      |
+| Shield TV               | P2897         | Shield Exp 9.1.1 | `v0.5.8`    | 2017 non-Pro                           |
 | Fire TV Stick 4K Max    | AFTKRT        | Fire OS 8        | `v0.5.6`    | 2023, 2nd gen                          |
-| Fire TV Stick Lite      | AFTSS         | Fire OS 7        | `v0.5.6`    | Pretty slow                            |
+| Fire TV Stick Lite      | AFTSS         | Fire OS 7        | `v0.5.8`    | Pretty slow                            |
 | Chromecast w/ Google TV | Chromecast HD | Android TV 12    | `v0.5.4`    | HD/non-4K                              |
-| Emulator                | x86           | Android TV 6     | `v0.4.0`    | Minimal testing<br/>Some icons don't show |
-| Emulator                | arm64         | Android TV 14    | `v0.5.6`    |                                        |
+| Emulator                | x86           | Android TV 6     | `v0.5.8`    | Minimal testing<br/>Some icons don't show |
+| Emulator                | arm64         | Android TV 14    | `v0.5.8`    |                                        |
 
 The app version is the latest version of the app that was tested.
 
