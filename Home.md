@@ -8,6 +8,7 @@ Welcome to the StashAppAndroidTV wiki!
 - Press and hold on any card for additional actions
 - Press and hold on the sort button to reverse it
 - Instantly play the selected scene or marker by pressing "Play" on your remote
+- Hit back accidentally and it jumped to the top of the grid? Press and hold back again to return where you were!
 
 ## [Device Compatibility](https://github.com/damontecres/StashAppAndroidTV/wiki/Device-Compatibility)
 
