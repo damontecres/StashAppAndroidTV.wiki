@@ -21,6 +21,12 @@ You can try:
 3. Disable video filters in advanced settings
 4. Disable experimental features in advanced settings
 
+## Images are cropped weirdly
+
+By default, images on cards (studios, performers, etc) are center cropped to fit. Often this isn't great.
+
+You can turn off the crop and scale the images down instead: go to Settings->Advanced and turn *off* "Card image handling"
+
 ## Read only mode
 
 Starting in `v0.5.3`, the app supports a read only mode!
