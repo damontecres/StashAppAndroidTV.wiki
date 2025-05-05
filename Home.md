@@ -12,7 +12,11 @@ Welcome to the StashAppAndroidTV wiki!
 
 ## [New Beta UI](https://github.com/damontecres/StashAppAndroidTV/wiki/New-Compose-UI)
 
+The new beta UI is available starting in `v0.6.1`!
+
 ## [Device Compatibility](https://github.com/damontecres/StashAppAndroidTV/wiki/Device-Compatibility)
+
+`StashAppAndroidTV` is compatible with most Android TV or Fire TV devices!
 
 ## [Read Only Mode](https://github.com/damontecres/StashAppAndroidTV/wiki/Read-Only-Mode)
 
