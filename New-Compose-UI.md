@@ -6,6 +6,9 @@ Starting with `v0.6.1`, you can enable the new UI in Settings->More UI Settings!
 
 See [#592](https://github.com/damontecres/StashAppAndroidTV/issues/592) for known issues and planned enhancements.
 
+
+![0_6_1_compose](https://github.com/user-attachments/assets/c2e5af91-56d5-4343-8b79-9a4be3695363)
+
 ## Theming
 
 The new UI supports dark and light modes. It also supports changing the overall aesthetic/coloring of the app using themes.
