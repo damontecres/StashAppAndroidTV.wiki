@@ -10,6 +10,8 @@ Welcome to the StashAppAndroidTV wiki!
 - Instantly play the selected scene or marker by pressing "Play" on your remote
 - Hit back accidentally and it jumped to the top of the grid? Press and hold back again to return where you were!
 
+## [New Beta UI](https://github.com/damontecres/StashAppAndroidTV/wiki/New-Compose-UI)
+
 ## [Device Compatibility](https://github.com/damontecres/StashAppAndroidTV/wiki/Device-Compatibility)
 
 ## [Read Only Mode](https://github.com/damontecres/StashAppAndroidTV/wiki/Read-Only-Mode)
