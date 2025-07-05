@@ -2,8 +2,8 @@
 
 If scenes don't seem to play right or the controls don't respond like you expect, try following these steps:
 
-1. Try forcing a transcode with the `Play with Transcoding` button
-    1. Find this on the scene details view by navigating down a few times to the `Actions` list
+1. Try forcing a transcode with the `Play with Transcoding` option
+    1. Find this on the scene details page under `More`
 2. Try disabling video filter and/or experimental features in Advanced Settings
 3. Try different Stream options in settings
     1. HLS & DASH usually work best
@@ -16,12 +16,14 @@ Still having issues? [File an issue](https://github.com/damontecres/StashAppAndr
 This probably means that the device thinks (or a preference overrides) that it can direct play the video. There are some other advanced settings that can be checked as well.
 
 You can try:
-1. Force a transcode with the `Play with Transcoding` button on the scene details page
+1. Force a transcode the `Play with Transcoding`
 2. Change codec overrides configured in advanced settings
 3. Disable video filters in advanced settings
 4. Disable experimental features in advanced settings
 
 ## Images are cropped weirdly
+
+*Legacy UI only*
 
 By default, images on cards (studios, performers, etc) are center cropped to fit. Often this isn't great.
 
@@ -55,17 +57,11 @@ You can try adjusting the advanced setting `Network timeout in seconds` ([#253](
 
 If encountering issues, users can override the decision by selecting the option at the bottom of a scene's details page.
 
-### `v0.2.7` or newer
+The app checks the device's codec support against the scene's primary file metadata comparing the video codec (eg HEVC, H264), audio codec (eg AC3, MP3), and container format (eg AVI, MP4). If the app believes the device supports all three, the file will be played directly without transcoding.
 
-Starting with `v0.2.7`, the app will check the device's codec support against the scene's primary file metadata comparing the video codec (eg HEVC, H264), audio codec (eg AC3, MP3), and container format (eg AVI, MP4). If the app believes the device supports all three, the file will be played directly without transcoding.
-
-It's not always possible to determine every supported codec or format, so some formats are assumed to be supported, such as AC3 audio or MP4 containers. These assumptions can be adjusted in advanced settings.
+The app is not always able to determine every supported codec or format perfectly, so some formats are assumed to be supported, such as AC3 audio or MP4 containers. These assumptions can be adjusted in advanced settings.
 
 See also [#273](https://github.com/damontecres/StashAppAndroidTV/pull/273) and [#274](https://github.com/damontecres/StashAppAndroidTV/pull/274)
-
-### `v0.2.6` or earlier
-
-In `v0.2.6` and earlier, the app relies on the server telling it whether or not a scene can be direct played.
 
 ## Develop build
 
