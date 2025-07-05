@@ -2,7 +2,7 @@
 
 The new UI is built using [Jetpack Compose](https://developer.android.com/compose), which is a modern toolkit for building a native Android UI. The initial development was done in https://github.com/damontecres/StashAppAndroidTV/pull/525.
 
-The new UI is the default starting with `v0.6.6.`.
+The new UI is the default starting with `v0.6.6`.
 
 See [#592](https://github.com/damontecres/StashAppAndroidTV/issues/592) for known issues and planned enhancements.
 
