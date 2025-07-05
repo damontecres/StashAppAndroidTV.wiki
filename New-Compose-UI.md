@@ -1,13 +1,10 @@
 # New UI using Jetpack Compose
 
-The new Beta UI is built using [Jetpack Compose](https://developer.android.com/compose), which is a modern toolkit for building a native Android UI. The initial development was done in https://github.com/damontecres/StashAppAndroidTV/pull/525.
+The new UI is built using [Jetpack Compose](https://developer.android.com/compose), which is a modern toolkit for building a native Android UI. The initial development was done in https://github.com/damontecres/StashAppAndroidTV/pull/525.
 
-Starting with `v0.6.1`, you can enable the new UI in Settings->More UI Settings!
+The new UI is the default starting with `v0.6.6.`.
 
 See [#592](https://github.com/damontecres/StashAppAndroidTV/issues/592) for known issues and planned enhancements.
-
-
-![0_6_1_compose](https://github.com/user-attachments/assets/c2e5af91-56d5-4343-8b79-9a4be3695363)
 
 ## Theming
 
