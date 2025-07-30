@@ -19,6 +19,8 @@ You can still revert to the legacy UI in Settings.
 
 `StashAppAndroidTV` is compatible with most Android TV and Fire TV devices!
 
+`StashAppAndroidTV` is also compatible with many Android phones and tablets! But the app is primarily designed for Android TV.
+
 ## [Read Only Mode](https://github.com/damontecres/StashAppAndroidTV/wiki/Read-Only-Mode)
 
 ## [Gathering App Logs](https://github.com/damontecres/StashAppAndroidTV/wiki/Gathering-app-logs)
