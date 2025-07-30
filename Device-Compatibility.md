@@ -1,8 +1,8 @@
 ## Overview
 
-The app supports many devices running Android TV OS, such as the NVIDIA Shield, Amazon Fire TV devices (Fire OS 6 or greater), or Chromecast with Google TV. It is not designed for use on phones or tablets.
+The app supports many devices running Android TV OS, such as the NVIDIA Shield, Amazon Fire TV devices (Fire OS 6 or greater), or Chromecast with Google TV. `v0.6.8` and newer have some support for touch devices such as phones and tablets.
 
-The minimum supported Android TV version is Android TV 6.0 (Marshmallow, API level 23). This includes devices running Fire TV OS 6+.
+The minimum supported Android TV version is Android TV 6.0 (Marshmallow, API level 23). This includes devices running Fire OS 6+.
 
 ### Tested devices
 
