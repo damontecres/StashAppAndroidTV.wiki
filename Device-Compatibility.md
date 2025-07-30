@@ -8,21 +8,31 @@ The minimum supported Android TV version is Android TV 6.0 (Marshmallow, API lev
 
 **Just because a device is not listed here does not mean it will not work!**
 
-| Device                        | Model         | OS Version       | App version | Notes                                                                           |
-| ----------------------------- | ------------- | ---------------- | ----------- | ------------------------------------------------------------------------------- |
-| Shield TV                     | P2897         | Shield Exp 9.1.1 | `v0.6.6`    | 2019 Pro                                                                        |
-| Shield TV                     | P3430         | Shield Exp 9.1.1 | `v0.6.6`    | 2019 Tube non-Pro                                                               |
-| Shield TV                     | P2897         | Shield Exp 9.1.1 | `v0.6.6`    | 2017 non-Pro                                                                    |
-| Fire TV Stick 4K Max, 2nd Gen | AFTKRT        | Fire OS 8        | `v0.6.0`    | 2023, 2nd gen                                                                   |
-| Fire TV Stick Lite            | AFTSS         | Fire OS 7        | `v0.6.0`    | Pretty slow                                                                     |
-| Chromecast w/ Google TV       | Chromecast HD | Android TV 12    | `v0.5.4`    | HD/non-4K                                                                       |
-| Emulator                      | x86           | Android TV 6     | `v0.5.8`    | Minimal testing<br/>Some icons don't show                                       |
-| Emulator                      | arm64         | Android TV 14    | `v0.6.6`    |                                                                                 |
-| Fire TV Stick 4K, 1st Gen     |               | Fire OS 6        | `v0.5.9`    | See [#529](https://github.com/damontecres/StashAppAndroidTV/issues/529) |
-
 If you use a device not listed, please open an issue so it can be added!
 
 The app version is the latest version of the app that was tested/reported.
+
+#### Android TV devices
+
+| Device                        | Model         | OS Version       | App version | Notes                                                                   |
+| ----------------------------- | ------------- | ---------------- | ----------- | ----------------------------------------------------------------------- |
+| Shield TV                     | P2897         | Shield Exp 9.1.1 | `v0.6.8`    | 2019 Pro                                                                |
+| Shield TV                     | P3430         | Shield Exp 9.1.1 | `v0.6.8`    | 2019 Tube non-Pro                                                       |
+| Shield TV                     | P2897         | Shield Exp 9.1.1 | `v0.6.8`    | 2017 non-Pro                                                            |
+| Fire TV Stick 4K Max, 2nd Gen | AFTKRT        | Fire OS 8        | `v0.6.8`    | 2023, 2nd gen                                                           |
+| Fire TV Stick Lite            | AFTSS         | Fire OS 7        | `v0.6.8`    | Pretty slow                                                             |
+| Chromecast w/ Google TV       | Chromecast HD | Android TV 12    | `v0.5.4`    | HD/non-4K                                                               |
+| Emulator                      | x86           | Android TV 6     | `v0.6.8`    | Minimal testing<br/>Some icons don't show                               |
+| Emulator                      | arm64         | Android TV 14    | `v0.6.8`    |                                                                         |
+| Fire TV Stick 4K, 1st Gen     |               | Fire OS 6        | `v0.5.9`    | See [#529](https://github.com/damontecres/StashAppAndroidTV/issues/529) |
+
+#### Android phones & tablets
+
+| Device                 | Model         | OS Version    | App version | Notes  |
+| ---------------------- | ------------- | ------------- | ----------- | ------ |
+| Fire Max 11 (13th Gen) | KFSNWI        | Fire OS 9     | `v0.6.8`    | Tablet |
+| Emulator               | Pixel 8 Pro   | Android TV 14 | `v0.6.8`    |        |
+| Emulator               | Medium Tablet | Android TV 14 | `v0.6.8`    |        |
 
 ### References
 
