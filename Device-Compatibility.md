@@ -31,8 +31,9 @@ The app version is the latest version of the app that was tested/reported.
 | Device                 | Model         | OS Version    | App version | Notes  |
 | ---------------------- | ------------- | ------------- | ----------- | ------ |
 | Fire Max 11 (13th Gen) | KFSNWI        | Fire OS 9     | `v0.6.8`    | Tablet |
-| Emulator               | Pixel 8 Pro   | Android TV 14 | `v0.6.8`    |        |
-| Emulator               | Medium Tablet | Android TV 14 | `v0.6.8`    |        |
+| Samsung Galaxy A53 5G  | SM-S536DL     | Android 15    | `v0.6.8`    |        |
+| Emulator               | Pixel 8 Pro   | Android 14    | `v0.6.8`    |        |
+| Emulator               | Medium Tablet | Android 14    | `v0.6.8`    |        |
 
 ### References
 
