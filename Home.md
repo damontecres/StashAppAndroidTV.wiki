@@ -11,7 +11,7 @@ Welcome to the StashAppAndroidTV wiki!
 
 ## [New UI](https://github.com/damontecres/StashAppAndroidTV/wiki/New-Compose-UI)
 
-The new UI is the default starting with `v0.6.6`!
+The new UI is the default starting with `v0.6.6`! Starting with `v0.6.8`, phones/tablets are supported too!
 
 You can still revert to the legacy UI in Settings.
 
@@ -19,7 +19,7 @@ You can still revert to the legacy UI in Settings.
 
 `StashAppAndroidTV` is compatible with most Android TV and Fire TV devices!
 
-`StashAppAndroidTV` is also compatible with many Android phones and tablets! But the app is primarily designed for Android TV.
+`StashAppAndroidTV` is also compatible with many Android phones and tablets! But the app is primarily designed for Android TV. This requires `v0.6.8` or newer.
 
 ## [Read Only Mode](https://github.com/damontecres/StashAppAndroidTV/wiki/Read-Only-Mode)
 
